@@ -6,7 +6,7 @@
 
 **Aim. Launch. Break through nine worlds.**
 
-[العربية](README_AR.md) · [Play in your browser](https://bricks-breaker-ball.vercel.app/en/play) · [Latest Android release](https://github.com/Msr7799/Brick_Breaker_GAME/releases/latest)
+[العربية](README_AR.md) · [Play in your browser](https://www.brickbreakerball.com/en/play) · [Latest Android release](https://github.com/Msr7799/Brick_Breaker_GAME/releases/latest)
 
 <a href="https://play.google.com/store/apps/details?id=com.forgepulse.brickbreakerball"><img src="readme-assets/google-play-badge.png" alt="Get it on Google Play" height="65"></a>
 
@@ -31,7 +31,7 @@ These images come directly from the Android game's runtime assets. The project a
 | [<img src="readme-assets/google-play-badge.png" alt="Google Play" height="34">](https://play.google.com/store/apps/details?id=com.forgepulse.brickbreakerball) | Android store listing. The GitHub APK may be a newer build than the store version. |
 | [<img src="readme-assets/google-play-games.svg" alt="Google Play Games" height="30"> Google Play Games](https://developers.google.com/games/services) | The Android app includes Play Games sign-in and connected progress features. |
 | [<img src="readme-assets/google-admob.svg" alt="Google AdMob" height="30"> Google AdMob](https://admob.google.com/) | Rewarded ads are integrated into the Android game. |
-| [Browser game](https://bricks-breaker-ball.vercel.app/en/play) | Play on the game's website. |
+| [Browser game](https://www.brickbreakerball.com/en/play) | Play on the game's website. |
 
 Google Play Games and AdMob require their respective Google services to be available on the device. Store billing and rewarded ads depend on their service and account configuration.
 

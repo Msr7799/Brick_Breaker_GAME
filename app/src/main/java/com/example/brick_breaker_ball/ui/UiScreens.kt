@@ -2111,7 +2111,7 @@ class SettingsScreen(
 
             adPrivacy != null && tapped(adPrivacy) -> game.monetization.rewardedAdGateway.showPrivacyOptions()
 
-            tapped(website) -> Gdx.net.openURI("https://bricks-breaker-ball.vercel.app")
+            tapped(website) -> Gdx.net.openURI("https://www.brickbreakerball.com")
 
             tapped(github) -> Gdx.net.openURI("https://github.com/msr7799")
 
@@ -2286,7 +2286,7 @@ class SettingsScreen(
 
             adPrivacy != null && tapped(adPrivacy) -> game.monetization.rewardedAdGateway.showPrivacyOptions()
 
-            tapped(website) -> Gdx.net.openURI("https://bricks-breaker-ball.vercel.app")
+            tapped(website) -> Gdx.net.openURI("https://www.brickbreakerball.com")
 
             tapped(github) -> Gdx.net.openURI("https://github.com/msr7799")
 

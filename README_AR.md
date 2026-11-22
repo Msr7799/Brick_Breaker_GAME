@@ -6,7 +6,7 @@
 
 **صوّب. أطلق. واكسر طريقك عبر تسعة عوالم.**
 
-[English](README.md) · [العب من المتصفح](https://bricks-breaker-ball.vercel.app/en/play) · [آخر إصدار لأندرويد](https://github.com/Msr7799/Brick_Breaker_GAME/releases/latest)
+[English](README.md) · [العب من المتصفح](https://www.brickbreakerball.com/en/play) · [آخر إصدار لأندرويد](https://github.com/Msr7799/Brick_Breaker_GAME/releases/latest)
 
 <a href="https://play.google.com/store/apps/details?id=com.forgepulse.brickbreakerball"><img src="readme-assets/google-play-badge.png" alt="حمّل اللعبة من Google Play" height="65"></a>
 
@@ -31,7 +31,7 @@
 | [<img src="readme-assets/google-play-badge.png" alt="Google Play" height="34">](https://play.google.com/store/apps/details?id=com.forgepulse.brickbreakerball) | صفحة اللعبة على متجر أندرويد. قد يكون APK الموجود في GitHub أحدث من نسخة المتجر. |
 | [<img src="readme-assets/google-play-games.svg" alt="Google Play Games" height="30"> Google Play Games](https://developers.google.com/games/services) | يتضمن تطبيق أندرويد تسجيل الدخول إلى Play Games وميزات التقدم المرتبطة بالحساب. |
 | [<img src="readme-assets/google-admob.svg" alt="Google AdMob" height="30"> Google AdMob](https://admob.google.com/) | إعلانات بمكافآت مدمجة في اللعبة. |
-| [العب على الموقع](https://bricks-breaker-ball.vercel.app/en/play) | تجربة اللعبة مباشرة من المتصفح. |
+| [العب على الموقع](https://www.brickbreakerball.com/en/play) | تجربة اللعبة مباشرة من المتصفح. |
 
 تحتاج ميزات Google Play Games وAdMob إلى توفر خدماتها على الجهاز. وتعتمد عمليات الشراء والإعلانات على إعدادات الخدمة والحساب.
 
